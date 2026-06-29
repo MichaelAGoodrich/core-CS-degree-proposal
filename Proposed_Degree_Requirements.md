@@ -1,6 +1,6 @@
 # Computer Science (BS) — Degree Structure Draft
 
-**Total Hours:** 74
+**Total Hours:** 75
 
 This document presents a structured Computer Science BS degree organized around enduring abstractions, coherent progression, and applied professional preparation for students pursuing a **terminal bachelor's degree**.
 
@@ -42,12 +42,14 @@ Depth is encouraged, but specialization is intentionally limited to ensure gradu
 ---
 
 ## Visual Curriculum Map
+**Total Credit Hours Across All Curriculum Requirements: 74**
 
 ```
 ┌─────────────────────────────┐
 │         CS Foundations      │
 │  Programming, Data, Systems │
 │  Discrete Math, Theory      │
+│  Total: 23 credits          │
 └───────────────┬─────────────┘
                 │
                 ▼
@@ -56,6 +58,7 @@ Depth is encouraged, but specialization is intentionally limited to ensure gradu
 │  Algorithms • Systems       │
 │  Languages • Databases • AI │
 │  (Key Paradigms & Models)   │
+│  Total: 18 credits          │
 └───────────────┬─────────────┘
                 │
                 ▼
@@ -64,19 +67,30 @@ Depth is encouraged, but specialization is intentionally limited to ensure gradu
 │   Learning Requirement      │
 │  Project • Internship •     │
 │  Research                   │
+│  Total: 3 credits           │
 └───────────────┬─────────────┘
                 │
                 ▼
 ┌─────────────────────────────┐
-│   Breadth Electives (4)     │
+│   Breadth Electives         |
+|  (choose 3 of 4 areas)      │
 │  AI/ML • HCI/Graphics       │
 │  Systems/Software • Theory  │
+│  Total: 9 credits           │
 └───────────────┬─────────────┘
                 │
                 ▼
 ┌─────────────────────────────┐
 │     Depth Elective          │
 │  Advanced Focus Area        │
+│  Total: 3 credits           │
+└─────────────────────────────┘
+
+┌─────────────────────────────┐
+│ Supporting Core Requirements│
+│  Math • Analytical Reasoning│
+│  Ethics and Writing         │
+│  Total: 18 credits          │
 └─────────────────────────────┘
 ```
 
@@ -87,7 +101,9 @@ The **capstone/experiential requirement intentionally sits between the junior co
 
 ---
 
-## CS Foundations  
+## CS Foundations 
+**23 credit hours**
+
 *(All CS Core courses except CS 312, CS 324, CS 340, CS 404)*
 
 | Course | Title | Credits |
@@ -105,6 +121,7 @@ The **capstone/experiential requirement intentionally sits between the junior co
 ---
 
 ## Junior Core  
+**18 credit hours**
 
 | Course | Title | Credits |
 |------|------|---------|
@@ -118,6 +135,7 @@ The **capstone/experiential requirement intentionally sits between the junior co
 ---
 
 ## Math Core
+**7 credit hours**
 
 | Course | Title | Credits |
 |------|------|---------|
@@ -127,7 +145,8 @@ The **capstone/experiential requirement intentionally sits between the junior co
 
 ---
 
-## Analytical Reasoning  
+## Analytical Reasoning
+**6 credit hours**  
 
 | Course | Title | Credits |
 |------|------|---------|
@@ -137,6 +156,7 @@ The **capstone/experiential requirement intentionally sits between the junior co
 ---
 
 ## Ethics and Writing
+**5 credit hours**
 
 | Course | Title | Credits |
 |------|------|---------|
