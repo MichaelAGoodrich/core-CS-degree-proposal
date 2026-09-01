@@ -1,6 +1,6 @@
-# CS 370: Artificial Intelligence
+# CS 372: Paradigms in Artificial Intelligence
 
-CS 370 is proposed as a required junior-core course because AI is now a foundational area of computer science, and every graduate should understand core AI concepts, paradigms, and limits.
+CS 370 is proposed as a required junior-core course because AI is now a foundational area of computer science, and every graduate should understand core AI concepts, paradigms, and limits. **The AI Committee that reviewed the course suggested a name change from _Introduction to Artificial Intelligence_ to something like _Paradigms in Artificial Intelligence_. The reasoning is that the class is not an AI literacy course or a "learn to program all AI algorithms" course, but rather a course that teaches basic AI paradgims through programming and other learning activities.**
 
 ## Required AI Course vs. AI Across the Curriculum
 
