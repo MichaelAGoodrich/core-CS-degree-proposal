@@ -25,6 +25,6 @@ The committee is aware that there is department discussion about the future of t
 Two brief brainstorm ideas that may be useful for future discussion:
 
 - Make space in CS 324 for GPU-based programming to reflect modern systems needs, including AI workloads.
-- Integrate security concepts taught from an architecture perspective so that all students have taken a class that teaches basic security concepts.
+- Integrate into CS 324 security concepts taught from an architecture perspective so that all students have taken a class that teaches basic security concepts.
 
 Any topic changes should align with the guiding principle that CS is the science of abstraction, with abstractions relevant to both theoretical maturity and programming practice.

@@ -33,3 +33,7 @@ Each required junior-core course deliberately combines foundational theory with 
 - **CS 370 (Artificial Intelligence)**: Theory of search, probabilistic reasoning, and learning paradigms; practice through implementing AI algorithms and applying them to real problems
 
 This integration ensures students don't emerge as either pure theorists or practitioners without conceptual grounding—they understand *why* practices exist and *how* to apply theory.
+
+## Programming by Specification Dialogue
+
+[Programming by Specification with an AI Programming Assistant](programming_by_specification_junior_core_dialog.md) presents an example programmer–AI dialogue that shows how the six junior-core areas can progressively shape a software specification. It covers algorithmic choices, systems architecture, programming-language abstractions, software design and validation, data systems, AI components, and a final cross-dimensional design review.
