@@ -1,6 +1,6 @@
 # Proposed Changes to the Original Draft
 
-The following compares the [original draft](Original_Draft_README.md) and earlier course plan with the revised proposal. The [course overview](README.md) reflects the new number and name, and the [revised course plan](AI_Paradigms_14_Week_Course_Plan.docx.md) develops the suggested schedule. The original draft is preserved unchanged, so some of its links point to former filenames.
+The following compares the [original draft](original/Original_Draft_README.md) and [earlier course plan](original/Original_AI_Paradigms_14_Week_Course_Plan.pdf) with the revised proposal. The [course overview](README.md) reflects the new number and name, and the [revised course plan](AI_Paradigms_14_Week_Course_Plan.docx.md) develops the suggested schedule. The original draft is preserved unchanged, so some of its links point to former filenames.
 
 | Area | Original draft | Proposed revision |
 |------|----------------|-------------------|

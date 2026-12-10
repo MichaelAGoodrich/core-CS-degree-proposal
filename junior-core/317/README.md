@@ -1,6 +1,6 @@
 # CS 317: Algorithmic Paradigms of AI
 
-See [proposed changes to the original draft](Difference_between_revised_and_old_proposal.md).
+See [proposed changes to the original draft](Difference_between_revised_and_old_proposal.md) and the [next-session to-do list](TODO.md).
 
 CS 317 is proposed as a required junior-core course because AI is now a foundational area of computer science, and every graduate should understand core AI concepts, paradigms, and limits. **The proposed name, _Algorithmic Paradigms of AI_, reflects the AI Committee's recommendation to emphasize paradigms. The class is not an AI literacy course or a "learn to program all AI algorithms" course, but rather a course that teaches basic AI paradigms through programming and other learning activities.**
 
@@ -14,4 +14,4 @@ CS 270 is a refactor and renumbering of the former 400-level Introduction to Mac
 
 ## Topics Overview
 
-CS 317 emphasizes AI paradigms and when to apply them, including core ideas in search, planning, probabilistic reasoning, optimization, and learning, along with ethical and societal implications. For a detailed weekly plan, see [junior-core/317/AI_Paradigms_14_Week_Course_Plan.pdf](AI_Paradigms_14_Week_Course_Plan.pdf). For ACM alignment, see [junior-core/317/CS317_ACM_Perspective.md](CS317_ACM_Perspective.md).
+CS 317 emphasizes AI paradigms and when to apply them, including core ideas in search, planning, probabilistic reasoning, optimization, and learning, along with ethical and societal implications. For a detailed weekly plan, see [the revised course plan](AI_Paradigms_14_Week_Course_Plan.docx.md). For ACM alignment, see [junior-core/317/CS317_ACM_Perspective.md](CS317_ACM_Perspective.md).
