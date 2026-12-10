@@ -7,7 +7,7 @@ This README consolidates the committee's current notes on how the proposed degre
 Considerations for better connecting theory to practice:
 
 - Shift some reducibility-proof emphasis to topics that help students connect theory to modern computing practice.
-- Introduce parallel computability and quantum computability as examples of how theoretical models shape real systems.
+- Introduce quantum computability as examples of how theoretical models shape real systems.
 - Include lambda calculus to support functional programming concepts used elsewhere in the curriculum.
 
 ## CS 260 — Web Programming
