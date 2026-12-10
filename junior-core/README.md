@@ -14,12 +14,13 @@ Moreover, this structure ensures the degree maintains the **theoretical scope wh
 
 ## Core Courses
 
-- [junior-core/312/](junior-core/312/) — CS 312: Algorithm Design and Analysis
-- [junior-core/324/](junior-core/324/) — CS 324: Systems Programming
-- [junior-core/330/](junior-core/330/) — CS 330: Programming Languages
-- [junior-core/340/](junior-core/340/) — CS 340: Software Design
-- [junior-core/352/](junior-core/352/) — CS 352: Database Systems
-- [junior-core/317/](junior-core/317/) — CS 317: Algorithmic Paradigms of AI
+- [junior-core/312/](312/) — CS 312: Algorithm Design and Analysis
+- [junior-core/317/](317/) — CS 317: Algorithmic Paradigms of AI
+- [junior-core/324/](324/) — CS 324: Systems Programming
+- [junior-core/330/](330/) — CS 330: Programming Languages
+- [junior-core/340/](340/) — CS 340: Software Design
+- [junior-core/352/](352/) — CS 352: Database Systems
+
 
 ## Theory and Practice Integration in the Junior Core
 
