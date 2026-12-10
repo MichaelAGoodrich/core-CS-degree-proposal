@@ -1,16 +1,16 @@
 # Computer Science BS Degree Proposal
 
-This repository contains the complete documentation for a proposed restructuring of the Computer Science Bachelor of Science degree at BYU. The proposal shifts from a course-accumulation model to a **conceptual, abstraction-centered curriculum** designed for students entering a rapidly evolving computing profession with a terminal bachelor's degree.
+This repository contains the complete documentation for a proposed restructuring of the Computer Science Bachelor of Science degree at BYU. The proposal emphasizes university education using a **conceptual, abstraction-centered curriculum** designed for students entering a rapidly evolving computing profession with a terminal bachelor's degree. Many of the program graduates will find the preparation sufficient for them to be equally comfortable in industry or graduate school.
 
 ## Overview and Alignment with Unit Review
 
-The proposed degree emphasizes **enduring CS abstractions** (algorithms, systems, data, AI, ethics) rather than short-lived tools, helping graduates remain adaptable over 10–15 years as technologies evolve. 
+The proposed degree emphasizes **enduring CS abstractions** (algorithms, systems, data, AI) rather than tools, helping graduates remain adaptable over 10–15 years as technologies evolve. 
 
 The 2025 Unit Review identified critical gaps in the current degree structure:
 - Unclear core competencies and insufficient theory-practice balance
 - Only **40% of CS majors currently leave with full-time job offers**
 - Only **15% of students engage in high-impact experiential learning** (RA positions)
-- **77% of undergraduates receive mentoring** (vs. 97% of graduates)—a significant professional development gap
+- **77% of undergraduates receive mentoring** (vs. 97% of graduate students)—a significant professional development gap
 
 This proposal addresses these gaps through:
 - **Clear Core Competencies**: Explicit definition through CS Foundations, Junior Core structure, and required breadth/depth areas
@@ -22,7 +22,7 @@ Total degree hours: **74 credits**. See [unit-review/](unit-review/) for detaile
 ### Key Principles
 
 - **Computer Science as the Science of Abstraction**: Focus on durable conceptual models over transient frameworks
-- **Terminal BS with Professional Intent**: Designed for industry readiness, not as a pipeline to graduate research
+- **Terminal BS with Professional Intent**: Designed to prepare students for industry or graduate school
 - **Breadth and Depth**: Explicit requirements across four core areas plus advanced specialization
 - **Required Experiential Learning**: Capstone, internship, or research experience
 
@@ -44,7 +44,7 @@ The required experiential learning component (capstone, internship, or research)
 - **Integrity under pressure**: Students face authentic deadline constraints and stakeholder expectations, not artificial lab conditions
 
 ### Lifelong Learning and Service
-We prepare students for careers spanning 20+ technology cycles by:
+We prepare students for careers spanning multiple technology cycles by:
 - Teaching abstractions that remain valid across paradigm shifts, not specific tools with 5-year lifespans
 - Requiring mentored reflection on learning processes alongside technical accomplishment
 - Emphasizing breadth across diverse CS domains, helping graduates recognize when they encounter new subdisciplines and know how to learn them
@@ -64,7 +64,7 @@ While our program should support BYU's spiritual educational aims, the primary o
 | Aspect | Change | Unit Review Alignment |
 |--------|--------|----------------------|
 | **Structure** | Split into CS Foundations → Junior Core → Breadth/Depth/Capstone | Establishes explicit core competencies |
-| **AI Coverage** | Now **required** in junior core (previously elective) | Industry-relevant preparation |
+| **AI Coverage** | Now **required** in CS 270 with AI algorithmic paradigms course in junior core | Industry-relevant preparation |
 | **Databases** | Now **required** in junior core (previously elective) | Industry-relevant preparation |
 | **Breadth** | **Explicit requirement** across 4 areas (previously implicit) | Clear, intentional breadth structure |
 | **Depth** | **Explicit 400-level requirement** (previously optional) | Specialization and depth reinforcement |
