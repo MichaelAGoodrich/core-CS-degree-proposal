@@ -14,4 +14,4 @@ The proposal requires CS 270 as a prerequisite for CS 317. CS 270 provides a fou
 
 ## Topics Overview
 
-CS 317 emphasizes AI paradigms and when to apply them, including core ideas in search, planning, probabilistic reasoning, optimization, and learning, along with ethical and societal implications. For a detailed weekly plan, see [the revised course plan](AI_Paradigms_14_Week_Course_Plan.docx.md). For ACM alignment, see [junior-core/317/CS317_ACM_Perspective.md](CS317_ACM_Perspective.md).
+CS 317 emphasizes AI paradigms and when to apply them, including search, planning, probabilistic reasoning, optimization, learning, and multiagent systems. Understanding AI algorithmic paradigms helps students move beyond describing observed agent behavior to reasoning about its possible causes, including sources of error and bias. The course also considers the ethical and societal implications of AI. For a detailed weekly plan, see [the revised course plan](AI_Paradigms_14_Week_Course_Plan.md). For ACM alignment, see [junior-core/317/CS317_ACM_Perspective.md](CS317_ACM_Perspective.md).
