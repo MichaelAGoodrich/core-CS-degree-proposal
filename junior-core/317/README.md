@@ -1,6 +1,6 @@
 # CS 317: Algorithmic Paradigms of AI
 
-See [proposed changes to the original draft](Difference_between_revised_and_old_proposal.md) and the [next-session to-do list](TODO.md).
+See [differences from the original draft](Difference_between_revised_and_old_proposal.md).
 
 CS 317 is proposed as a required junior-core course because AI is now a foundational area of computer science, and every graduate should understand core AI concepts, paradigms, and limits. The proposed name, **_Algorithmic Paradigms of AI_, reflects the AI Committee's recommendation to emphasize paradigms.** The class is not an AI literacy course or a "learn to program all AI algorithms" course, but rather a course that teaches basic AI paradigms through programming and other learning activities.
 
