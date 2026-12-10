@@ -8,7 +8,7 @@
 - [3. Programming Languages and Abstractions — CS 330](#3-programming-languages-and-abstractions--cs-330)
 - [4. Software Architecture, Design Patterns, and Validation — CS 340](#4-software-architecture-design-patterns-and-validation--cs-340)
 - [5. Data Systems and Data Management — CS 352](#5-data-systems-and-data-management--cs-352)
-- [6. AI Paradigms and Intelligent Components — CS 371](#6-ai-paradigms-and-intelligent-components--cs-371)
+- [6. AI Paradigms and Intelligent Components — CS 317](#6-ai-paradigms-and-intelligent-components--cs-317)
 - [7. Final Cross-Dimensional Design Review](#7-final-cross-dimensional-design-review)
 
 ---
@@ -27,7 +27,7 @@ The goal is code that is **testable, maintainable, understandable, secure, priva
 
 # 0. Opening Dialog: Programming by Specification and Understanding the AI Assistant
 
-### CS 371: Understanding the AI Programming Assistant
+### CS 317: Understanding the AI Programming Assistant
 
 - **Human:** Before we design the program, I want to establish how I will use you as an AI programming assistant. I will treat this process as **programming by specification**. My responsibility is to progressively specify the important properties of the solution before asking you to generate substantial code.
 
@@ -482,9 +482,9 @@ A data-system specification identifying:
 
 ---
 
-# 6. AI Paradigms and Intelligent Components — CS 371
+# 6. AI Paradigms and Intelligent Components — CS 317
 
-The opening CS 371 dialogue established how we should reason about the **AI programming assistant**. We now use the second part of CS 371 knowledge to decide whether and how AI should appear **inside the software being built**.
+The opening CS 317 dialogue established how we should reason about the **AI programming assistant**. We now use the second part of CS 317 knowledge to decide whether and how AI should appear **inside the software being built**.
 
 ### Is AI Appropriate?
 

@@ -22,7 +22,7 @@ Documentation for the restructured junior-level core courses (taken after CS fou
   - **[README.md](junior-core/340/README.md)** — Course overview and inclusion notes
 - **[352/](junior-core/352/)** — Database Systems (including topics and schedule)
   - **[README.md](junior-core/352/README.md)** — Course overview and supporting documents
-- **[370/](junior-core/370/)** — Artificial Intelligence (with ACM perspective and comparison to CS 270)
+- **[317/](junior-core/317/)** — Algorithmic Paradigms of AI (with ACM perspective and comparison to CS 270)
 - **[README.md](junior-core/README.md)** — Overview of the junior core structure
 
 Note that the required introduction to AI is not intended to replace [integrating AI across the curriculum](ai-across-curriculum/AI_Code_Curriculum_Integration.md). Rather, it is intended to be a class that teaches several of the abstractions that are needed for students who will need to understand and use AI-based tools throughout their careers. 

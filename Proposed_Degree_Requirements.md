@@ -130,7 +130,7 @@ The **capstone/experiential requirement intentionally sits between the junior co
 | CS 330 | Concepts of Programming Languages | 3.0 |
 | CS 340 | Software Design | 3.0 |
 | CS 352 | Databases | 3.0 |
-| CS 370 | Introduction to Artificial Intelligence | 3.0 |
+| CS 317 | Algorithmic Paradigms of AI | 3.0 |
 
 ---
 

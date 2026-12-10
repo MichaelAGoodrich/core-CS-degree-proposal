@@ -19,7 +19,7 @@ Moreover, this structure ensures the degree maintains the **theoretical scope wh
 - [junior-core/330/](junior-core/330/) — CS 330: Programming Languages
 - [junior-core/340/](junior-core/340/) — CS 340: Software Design
 - [junior-core/352/](junior-core/352/) — CS 352: Database Systems
-- [junior-core/370/](junior-core/370/) — CS 370: Artificial Intelligence
+- [317/](317/) — CS 317: Algorithmic Paradigms of AI
 
 ## Theory and Practice Integration in the Junior Core
 
@@ -30,7 +30,7 @@ Each required junior-core course deliberately combines foundational theory with 
 - **CS 330 (Programming Languages)**: Theory of language design, type systems, and parsing; practice through building interpreters and implementing language features
 - **CS 340 (Software Design)**: Theory of design patterns, architecture principles, and software evolution; practice through team projects building real applications
 - **CS 352 (Database Systems)**: Theory of data models, query optimization, and consistency guarantees; practice through SQL implementation and building data systems
-- **CS 370 (Artificial Intelligence)**: Theory of search, probabilistic reasoning, and learning paradigms; practice through implementing AI algorithms and applying them to real problems
+- **CS 317 (Algorithmic Paradigms of AI)**: Theory of search, probabilistic reasoning, and learning paradigms; practice through implementing AI algorithms and applying them to real problems
 
 This integration ensures students don't emerge as either pure theorists or practitioners without conceptual grounding—they understand *why* practices exist and *how* to apply theory.
 

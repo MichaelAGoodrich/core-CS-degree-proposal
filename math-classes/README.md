@@ -22,7 +22,7 @@ The proposed math requirements shift from a traditional pure-math emphasis (calc
 
 **Probability and Statistics (STAT 240) — 3 credits**
 - Essential for understanding data-driven algorithms, statistical testing, ML/AI, and A/B testing in industry
-- Complements CS 352 (Databases) and CS 370 (AI) course material with formal probability foundations
+- Complements CS 352 (Databases) and CS 317 (AI) course material with formal probability foundations
 - Industry ubiquitous: Every CS role increasingly involves statistical reasoning
 
 **Statistical Data Analysis (STAT 121) — 3 credits**

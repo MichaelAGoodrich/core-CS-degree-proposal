@@ -1,4 +1,4 @@
-# CS 270 and CS 370: Scope, Goals, and Comparative Coverage
+# CS 270 and CS 317: Scope, Goals, and Comparative Coverage
 
 ## Course Descriptions
 
@@ -11,15 +11,15 @@ Source: https://catalog.byu.edu/courses/dBwXcrBxxGfbtBqMvDyJ
 
 ---
 
-### CS 370 — Introduction to Artificial Intelligence
+### CS 317 — Algorithmic Paradigms of AI
 
-CS 370 focuses on building strong mental models of AI paradigms, understanding when and why they apply, comparing their strengths and limitations, and reasoning about their ethical and societal implications. Goals, learning outcomes, and teaching methodology emphasize paradigm-level understanding, experimentation, and ethical reflection.
+CS 317 focuses on building strong mental models of AI paradigms, understanding when and why they apply, comparing their strengths and limitations, and reasoning about their ethical and societal implications. Goals, learning outcomes, and teaching methodology emphasize paradigm-level understanding, experimentation, and ethical reflection.
 
 ---
 
 ## ChatGPT Summary: Intersection and Unique Differences
 
-### In CS 370 but Not CS 270
+### In CS 317 but Not CS 270
 
 | Topic Area | Specific Content | Notes |
 |-----------|----------------|-------|
@@ -36,14 +36,14 @@ CS 370 focuses on building strong mental models of AI paradigms, understanding w
 
 ---
 
-### In CS 270 but Not CS 370
+### In CS 270 but Not CS 317
 
 | Topic Area | Specific Content | Notes |
 |-----------|----------------|-------|
 | Data Mining Methods | Association rules, traditional workflows | CS 270 description |
-| Clustering Algorithms | k-means, hierarchical, DBSCAN | Not explicit in CS 370 |
+| Clustering Algorithms | k-means, hierarchical, DBSCAN | Not explicit in CS 317 |
 | ML Pipeline & Tooling | Preprocessing, feature engineering, tuning | Engineering-focused |
-| Deep Learning Engineering | CNNs, RNNs, training heuristics | Conceptual only in CS 370 |
+| Deep Learning Engineering | CNNs, RNNs, training heuristics | Conceptual only in CS 317 |
 | Ensemble Methods | Boosting, bagging, stacking | Beyond RF |
 | Real-World ML Projects | Deployment-facing applied ML | Central to CS 270 |
 | Statistical Foundations | Bias–variance, generalization theory | Not emphasized |
@@ -52,7 +52,7 @@ CS 370 focuses on building strong mental models of AI paradigms, understanding w
 
 ### Shared Coverage in Both Courses
 
-| Shared Area | CS 270 Coverage | CS 370 Coverage |
+| Shared Area | CS 270 Coverage | CS 317 Coverage |
 |------------|----------------|----------------|
 | Supervised ML Foundations | Logistic regression, decision trees | Week 9 — classifiers, trees |
 | Neural Networks | Deep learning fundamentals | Week 10 — perceptron, FFNs |

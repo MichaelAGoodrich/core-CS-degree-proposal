@@ -2,6 +2,8 @@
 
 There are 22 total respondents.
 
+Course references in this summary use the proposed current number CS 317; the survey addressed the earlier proposal, not the revised course. The raw responses retain their original wording.
+
 ## Executive Summary for each category
 
 ### Vision Statement
@@ -14,7 +16,7 @@ There are 22 total respondents.
 
  - **General**: 19 generally support, 3 do not support
  - **Strengths**: The junior core is viewed as a strong and practical addition, building on existing structures while remaining easy to implement and aligned with a data-driven world. It is seen as providing a robust, traditional foundation in computer science, with the cohort model offering meaningful potential to enhance student learning and engagement.
- - **Weaknesses**: The feedback raises concerns about specific course choices in the junior core, particularly the role and relevance of CS 370 (AI/ML), CS 330, and CS 352, with some questioning whether alternatives like CS 270 or newer topics like agentic computing would be more appropriate. Respondents also note gaps such as the lack of security coverage, unclear course content and structure (especially for 352), and insufficient justification for why these particular courses form the core.
+ - **Weaknesses**: The feedback raises concerns about specific course choices in the junior core, particularly the role and relevance of CS 317 (AI/ML), CS 330, and CS 352, with some questioning whether alternatives like CS 270 or newer topics like agentic computing would be more appropriate. Respondents also note gaps such as the lack of security coverage, unclear course content and structure (especially for 352), and insufficient justification for why these particular courses form the core.
 
 ### Math Foundation
 
@@ -35,19 +37,19 @@ There are 22 total respondents.
 ## General Observations from Weaknesses Comments
 
 ### Lack of clear rationale and coherence in design
-The curriculum lacks a clearly articulated rationale for why specific courses and structures were chosen—for example, why CS 330, CS 352, and CS 370 are in the junior core, or why electives are divided into four categories—making it difficult to see how the design aligns with the stated vision.
+The curriculum lacks a clearly articulated rationale for why specific courses and structures were chosen—for example, why CS 330, CS 352, and CS 317 are in the junior core, or why electives are divided into four categories—making it difficult to see how the design aligns with the stated vision.
 
 ### Scalability, resource constraints, and consistency of student experience
 The proposed structure may not scale given current faculty capacity, particularly for mentorship-heavy components like research, internships, and capstones, making it difficult to provide all students with high-quality opportunities. As a result, experiences may vary widely in rigor and value, leading to inconsistent student outcomes.
 
 ### Misalignment with industry trends and modern CS (especially AI)
-The curriculum underemphasizes modern areas such as AI/ML, agent-based systems, and security—for example, requiring CS 370 (focused on traditional AI topics like search and planning) instead of or over alternatives like CS 270 (intro to ML), and lacking coverage of agent engineering or LLM-based systems.
+The curriculum underemphasizes modern areas such as AI/ML, agent-based systems, and security—for example, requiring CS 317 (focused on traditional AI topics like search and planning) instead of or over alternatives like CS 270 (intro to ML), and lacking coverage of agent engineering or LLM-based systems.
 
 ### Course selection, structure, and level appropriateness
-Some required courses do not clearly align with goals or level expectations—for example, CS 352 (formerly 452) may be too advanced for a 300-level course, and there are questions about the importance of CS 330, CS 370, and requiring Stat 240 versus alternatives like Stat 220.
+Some required courses do not clearly align with goals or level expectations—for example, CS 352 (formerly 452) may be too advanced for a 300-level course, and there are questions about the importance of CS 330, CS 317, and requiring Stat 240 versus alternatives like Stat 220.
 
 ### Flexibility in curriculum structure
-The structure is overly rigid, requiring fixed elective categories and specific courses rather than allowing alternatives (e.g., Stat 220 vs. 240, CS 270 vs. 370), and enforcing predefined tracks that may not reflect the diversity of areas like HCI, graphics, and systems.
+The structure is overly rigid, requiring fixed elective categories and specific courses rather than allowing alternatives (e.g., Stat 220 vs. 240, CS 270 vs. 317), and enforcing predefined tracks that may not reflect the diversity of areas like HCI, graphics, and systems.
 
 ### Imbalance between theory, practice, breadth, and depth
 The curriculum leans too heavily toward abstraction and theory at the expense of practical problem-solving, while also raising questions about whether requirements like additional math (e.g., Stat 240) and broad electives strike the right balance between depth and breadth.

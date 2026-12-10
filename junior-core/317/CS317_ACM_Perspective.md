@@ -10,7 +10,7 @@
 
 ---
 
-## Proposed CS 370
+## Proposed CS 317
 
 ### Course Goal
 
@@ -30,7 +30,7 @@ By the end of the course, students will be able to:
 
 ## Core Hours
 
-| Knowledge Unit | CS Core Hours | KA Core Hours | CS 370 Hours |
+| Knowledge Unit | CS Core Hours | KA Core Hours | CS 317 Hours |
 |---------------|---------------|---------------|--------------|
 | Fundamental Issues | 2 | 1 | 3 |
 | Search (discrete, hill-climbing) | 2 + 3 (AL) | 6 | 6 |
