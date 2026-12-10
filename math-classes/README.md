@@ -20,20 +20,17 @@ The proposed math requirements shift from a traditional pure-math emphasis (calc
 - MATH 215 (Computational) adds practical implementation skills for large-scale numerical problems
 - Two-course sequence balances theory with computational practice
 
-**Probability and Statistics (STAT 240) — 3 credits**
-- Essential for understanding data-driven algorithms, statistical testing, ML/AI, and A/B testing in industry
-- Complements CS 352 (Databases) and CS 317 (AI) course material with formal probability foundations
-- Industry ubiquitous: Every CS role increasingly involves statistical reasoning
+**Introduction to Machine Learning (CS 270) — 3 credits**
+- Introduces supervised, unsupervised, and reinforcement learning and the kinds of problems they address
+- Develops experience implementing models, preparing data, and evaluating model performance
+- Explores the mathematical and logical principles of machine learning and ethical issues such as bias, fairness, and transparency
+- Provides a foundation for CS 317 (Algorithmic Paradigms of AI), for which it is a prerequisite
 
 **Statistical Data Analysis (STAT 121) — 3 credits**
 - Provides hands-on data exploration, visualization, and practical analysis skills
-- Bridges probability theory (STAT 240) with applied data science
+- Provides statistical reasoning that supports applied data analysis and machine learning
 - Supports project-based work in capstone, research, and upper-level CS courses
 
-**Fundamentals of Mathematics (MATH 290) — 3 credits**
-- Provides discrete mathematics, logic, and proof techniques essential for CS 312 (Algorithms) and theoretical CS
-- Replaces traditional "Discrete Math" course with broader grounding in mathematical reasoning
-- Supports students transitioning from K–12 math to abstract proof-based thinking
 
 ## Data-Oriented Reasoning Across CS Careers
 
@@ -49,4 +46,4 @@ Nearly every future CS career path will involve handling, analyzing, or reasonin
 
 **The math requirements in this proposal provide the analytical foundations** that enable graduates to engage with data across all these specializations. Rather than teaching "data science" as a separate track, we embed data-oriented mathematical reasoning throughout the curriculum, ensuring every CS graduate can think statistically and mathematically about problems they encounter.
 
-This approach supports both immediate professional readiness and long-term career adaptability: the mathematical foundations (linear algebra, probability, optimization, discrete math) remain valid across technology shifts, while specific tools and frameworks change.
+This approach supports both immediate professional readiness and long-term career adaptability: mathematical and analytical reasoning remains valuable across technology shifts, while specific tools and frameworks change.

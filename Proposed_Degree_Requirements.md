@@ -151,7 +151,9 @@ The **capstone/experiential requirement intentionally sits between the junior co
 | Course | Title | Credits |
 |------|------|---------|
 | STAT 121 | Introduction to Statistical Data Analysis | 3.0 |
-| STAT 240 | Probability and Inference I | 3.0 |
+| CS 270 | Introduction to Machine Learning | 3.0 |
+
+CS 270 is required and is a prerequisite for CS 317.
 
 ---
 

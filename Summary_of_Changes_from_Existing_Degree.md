@@ -9,7 +9,7 @@ This table summarizes **structural and philosophical differences** between the p
 | **Organizing Principle** | Course-list driven with flexible electives. | Organized around **enduring CS abstractions** (algorithms, systems, data, AI, ethics). |
 | **Core Structure** | Single CS core (11 required courses). | Split into **CS Foundations** and a cohesive **Junior Core** emphasizing paradigms and integration. |
 | **Junior-Level Coherence** | Junior-level courses dispersed across core and electives. | Clearly defined **Junior Core** (Algorithms, Systems, Languages, Databases, AI). |
-| **AI Coverage** | AI/ML appears primarily as electives. | **AI is required** in the junior core as a foundational paradigm. |
+| **AI Coverage** | AI/ML appears primarily as electives. | **CS 270 is required** before CS 317, the junior-core AI paradigms course. |
 | **Databases** | Database course is optional (elective). | **Databases required** in the junior core. |
 | **Electives Structure** | Large, flexible elective pool (21 credits) with many options. | **Structured electives**: Breadth (4 areas) + Depth (1 advanced course). |
 | **Breadth Requirement** | Implicit; students may cluster in one area. | **Explicit breadth across four areas** (AI/ML, HCI/Graphics, Systems/Software, Theory). |
